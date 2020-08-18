@@ -3,7 +3,7 @@ Wyant College of Optical Science, University of Arizona
 
 This document describes Matlab software written for the control of the "Stepper Polarimeter" located in Meinel 767. It is based on the original instrument software designed by Brian Daughtey and adapted by Lisa Li. Matlab software adapted by Kira Hart. This document is broken into 4 sections
 
-1. Instrument Control 
+1. [Instrument Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Instrument-Control-Software)
 2. File Structure and I/O
 3. Calibration
 4. Polarimetric Data Analysis
