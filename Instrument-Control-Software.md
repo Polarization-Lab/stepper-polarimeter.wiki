@@ -1,4 +1,4 @@
-This section describes functions related to the control of the instrument. It is divided into 7 sections:
+This section describes functions related to the control of the instrument. It is divided into 6 sections:
 1. Camera Control
 2. PSA/PSG Control
 3. Reference Detector Control
