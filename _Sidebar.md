@@ -3,7 +3,7 @@
 * [Camera Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Camera-Control)<br/>
 * [PSA/PSG Control](https://github.com/kira-hart/stepper-polarimeter/wiki/PSA-PSG-Control)<br/>
 * [Reference Detector Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Reference-Detector-Control)<br/>
-* Monochromator Control
+* [Monochromator Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Monochromator-Control)<br/>
 * Shutter Control
 * Imaging Sequence<br/>
 
