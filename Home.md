@@ -1,7 +1,12 @@
 # Welcome to the stepper-polarimeter wiki!
-Wyant College of Optical Science , University of Arizona 
+Wyant College of Optical Science, University of Arizona 
 
-This document describes Matlab software written for the control of the "Stepper Polarimeter" located in Meinel 767. It is based on the original instrument software designed by Brian Daughtey and adapted by Lisa Li. Matlab software adapted by Kira Hart. 
+This document describes Matlab software written for the control of the "Stepper Polarimeter" located in Meinel 767. It is based on the original instrument software designed by Brian Daughtey and adapted by Lisa Li. Matlab software adapted by Kira Hart. This document is broken into 4 sections
+
+1. Instrument Control 
+2. File Structure and I/O
+3. Calibration
+4. Polarimetric Data Analysis
 
 ## Instrument Overview
 The stepper is a Mueller Matrix imaging polarimeter. To reconstruct the Mueller matrix of a sample the Stepper Polarimeter measures a sequence of 64 images at varying polarization state generator (PSG) and polarization state analyzer (PSA) configurations. These 64 measurements set up a system of linear equations that relate the measured flux to the Mueller matrix elements. This linear system is called the polarimetric measurement equation. 
