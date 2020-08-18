@@ -1,4 +1,12 @@
-Home
-Instrument Control
-*Camera Control
-*
+Home <br/>
+[Instrument Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Instrument-Control-Software)<br/>
+* [Camera Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Camera-Control)
+* PSA/PSG Control
+* Reference Detector Control
+* Monochromator Control
+* Shutter Control
+* Imaging Sequence<br/>
+
+File Structure and I/O <br/>
+Calibration <br/>
+Polarimetric Data Analysis <br/>
