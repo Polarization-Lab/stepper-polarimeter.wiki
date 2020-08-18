@@ -1,1 +1,1 @@
-![](https://github.com/kira-hart/stepper-polarimeter/blob/master/wiki_images/Full_Logo3gray.png)
+![](https://github.com/kira-hart/stepper-polarimeter/blob/master/wiki_images/College-of-Optical-Sciences_Scripted_PRIMARY.png)
