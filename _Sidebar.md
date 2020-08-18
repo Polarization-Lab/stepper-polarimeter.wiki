@@ -2,7 +2,7 @@
 [Instrument Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Instrument-Control-Software)<br/>
 * [Camera Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Camera-Control)
 * [PSA/PSG Control](https://github.com/kira-hart/stepper-polarimeter/wiki/PSA-PSG-Control)
-* Reference Detector Control
+* [Reference Detector Control]((https://github.com/kira-hart/stepper-polarimeter/wiki/Reference-Detector-Control))
 * Monochromator Control
 * Shutter Control
 * Imaging Sequence<br/>
