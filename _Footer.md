@@ -1,0 +1,1 @@
+![](https://github.com/kira-hart/stepper-polarimeter/blob/master/wiki_images/Full_Logo3gray.png)
