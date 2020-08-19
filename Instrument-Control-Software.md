@@ -6,3 +6,4 @@ This section describes functions related to the control of the instrument. It is
 5. [Shutter Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Shutter-Control)
 6. Imaging Sequence 
 
+All of the functions in this section depend on the instruments being initialized. Before attempting any operation, a user should run `initialize.m` and populate their workspace with the communication objects. 
