@@ -4,7 +4,7 @@
 * [PSA/PSG Control](https://github.com/kira-hart/stepper-polarimeter/wiki/PSA-PSG-Control)<br/>
 * [Reference Detector Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Reference-Detector-Control)<br/>
 * [Monochromator Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Monochromator-Control)<br/>
-* Shutter Control
+* [Shutter Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Shutter-Control) <br/>
 * Imaging Sequence<br/>
 
 File Structure and I/O <br/>
