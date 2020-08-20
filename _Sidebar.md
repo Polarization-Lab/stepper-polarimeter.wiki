@@ -6,7 +6,7 @@
  * [Reference Detector Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Reference-Detector-Control)<br/>
  * [Monochromator Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Monochromator-Control)<br/>
  * [Shutter Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Shutter-Control) <br/>
- * Imaging Sequence<br/>
+ * [Image Sequence](https://github.com/kira-hart/stepper-polarimeter/wiki/Image-Sequence)<br/>
 
 3. File Structure and I/O <br/>
 4. Calibration <br/>
