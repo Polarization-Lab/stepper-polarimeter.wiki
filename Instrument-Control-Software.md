@@ -4,6 +4,6 @@ This section describes functions related to the control of the instrument. It is
 3. [Reference Detector Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Reference-Detector-Control)<br/>
 4. [Monochromator Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Monochromator-Control)
 5. [Shutter Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Shutter-Control)
-6. Imaging Sequence 
+6. [Image Sequence](https://github.com/kira-hart/stepper-polarimeter/wiki/Image-Sequence)
 
 All of the functions in this section depend on the instruments being initialized. Before attempting any operation, a user should run `initialize.m` and populate their workspace with the communication objects. 
