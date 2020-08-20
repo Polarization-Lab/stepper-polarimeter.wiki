@@ -1,5 +1,5 @@
 [Home](https://github.com/kira-hart/stepper-polarimeter/wiki) <br/>
- Components and Design <br/>
+ [Components and Design](https://github.com/kira-hart/stepper-polarimeter/wiki/Instrument-Components-and-Design) <br/>
 [Instrument Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Instrument-Control-Software)<br/>
 * [Camera Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Camera-Control)<br/>
 * [PSA/PSG Control](https://github.com/kira-hart/stepper-polarimeter/wiki/PSA-PSG-Control)<br/>
