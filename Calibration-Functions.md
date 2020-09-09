@@ -10,7 +10,7 @@ load image data (DFC, and averaging)
 load ref data (averaging)
 
 1. imports image data, imports the reference data
-2. reference correction
+2. reference correction (in jake's read cal data)
 
 return an Nlambda x 64 x ROIx by ROIy matrix
 
@@ -39,5 +39,6 @@ above values into hdf5 file
 
 
 
-##
+## CreateWMatrix()
+now called aircalroutine_mkedit2
 
