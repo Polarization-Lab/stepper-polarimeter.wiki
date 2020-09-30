@@ -1,7 +1,10 @@
 # Reference Detector Control
+ Both the reference detector and shutter interface with Matlab through a [NI DAQ USB-6210](https://www.ni.com/en-us/support/model.usb-6210.html). The reference detector is connected to analog input port 17. 
 
-This software interfaces digital multi-meter (DMM) to read out the voltage reported by the reference detector
+## Example : Command Line Interfaces with the DAQ
 
+# Legacy DMM Control 
+Prior to October 2020, the reference detector was communicated with through an interface with a digital multi-meter (DMM). While this code is now legacy it is included below in the event that the DMM is needed for other projects. 
 ## initializeDMM
 **COMdmm = InitializeDMM()**
 > _Summary_
