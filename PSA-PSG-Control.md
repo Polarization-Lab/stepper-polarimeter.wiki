@@ -58,3 +58,13 @@ This software interfaces Newport XPS motion controller.
 >* **numMeas** (int) number of measurements in sequence
 >_Output_
 >* **[PSA,PSG]** (arr) 2 arrays of PSA/PSG angles in degrees
+
+# Trouleshooting
+If struggling to connect to the xps motor first check that you are connected to the ethernet and are authenticated on the network. If that doesn't work, you may need to reconfigure the static IP address. The IP address information can be found on 765-Polarizer/Stepper at C://Stepper Polarimeter//IP_information.txt. To make this change follow the steps below:
+1. Settings > Network and Internet
+2. Click Network Connections
+3. Right-click on ethernet and select properties
+4. Select IPv4/TCP in the list
+5. input and save the information in IT_information.txt
+
+This change may take a few minutes to take effect, wait then retry the initialization 
