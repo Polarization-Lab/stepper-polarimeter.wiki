@@ -9,6 +9,6 @@
  * [Image Sequence](https://github.com/kira-hart/stepper-polarimeter/wiki/Image-Sequence)<br/>
 
 3. File Structure and I/O <br/>
-4. Calibration <br/>
+4. [Calibration](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Calibration) <br/>
  [Setting Exposure Times](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Setting-Exposure-Times) <br/>
 5. Polarimetric Data Analysis <br/>
