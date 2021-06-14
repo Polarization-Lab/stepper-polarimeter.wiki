@@ -6,7 +6,7 @@ This document describes Matlab software written for the control of the "Stepper 
 1. [Instrument Components and Design](https://github.com/kira-hart/stepper-polarimeter/wiki/Instrument-Components-and-Design)  <br/>
 2. [Instrument Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Instrument-Control-Software)<br/>
 3. File Structure and I/O<br/>
-4. Calibration<br/>
+4. [Calibration](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Calibration)<br/>
 5. Polarimetric Data Analysis<br/>
 
 ## Instrument Overview
