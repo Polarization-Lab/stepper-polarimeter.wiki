@@ -1,7 +1,7 @@
 # Welcome to the stepper-polarimeter wiki!
 ![](https://github.com/kira-hart/stepper-polarimeter/blob/master/wiki_images/Full_Logo3gray.png)
 <br/>
-This document describes Matlab software written for the control of the "Stepper Polarimeter" located in Meinel 767. It is based on the original instrument software designed by Brian Daughtey and adapted by Lisa Li. Matlab software adapted by Kira Hart. This document is broken into 5 sections
+This document describes Matlab software written for the control of the "Stepper Polarimeter" located in Meinel 765. It is based on the original instrument control software designed by Brian Daughtey and adapted by Lisa Li. Matlab software adapted by Kira Hart. This document is broken into 5 sections
 
 1. [Instrument Components and Design](https://github.com/kira-hart/stepper-polarimeter/wiki/Instrument-Components-and-Design)  <br/>
 2. [Instrument Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Instrument-Control-Software)<br/>
