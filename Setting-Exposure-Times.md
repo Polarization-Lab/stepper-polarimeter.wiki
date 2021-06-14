@@ -1,2 +1,4 @@
+Solving for Exposure 
 
-stuff
+solve_exposure.m
+
