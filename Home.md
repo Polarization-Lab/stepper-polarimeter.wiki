@@ -9,3 +9,4 @@ This document describes Matlab software written for the control of the "Stepper 
 4. [Calibration](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Calibration)<br/>
 5. [Polarimetric Data Analysis](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Polarimetric-Data-Analysis)<br/>
 
+![Image of Stepper Polarimeter](https://github.com/Polarization-Lab/stepper-polarimeter/blob/master/wiki_images/Stepper.jpg)
