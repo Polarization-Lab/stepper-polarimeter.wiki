@@ -13,3 +13,5 @@
  * [Setting Exposure Times](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Setting-Exposure-Times) <br/>
  * [Wavelength Sweep](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Wavelength-Sweep) <br/>
 5. Polarimetric Data Analysis <br/>
+* Theory
+* Functions
