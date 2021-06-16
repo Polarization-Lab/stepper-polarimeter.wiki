@@ -14,6 +14,9 @@ The instrument is comprised of
 
 (2) and (3) form the Polarization State Generator (PSG); (5) and (6) form the Polarization State Analyzer (PSA)
 
+![](https://github.com/Polarization-Lab/stepper-polarimeter/blob/master/wiki_images/Stepper.jpg)
+Image of the Stepper Polarimeter 
+
 ### Removable Retarders
 The Stepper Polarimeter has a pair of visible spectrum retarders and near infrared spectrum retarders. “VIS” is written on the visible pair while “NIR” is written on the near infrared pair. The generator and analyzer of each set are labeled. The wave-plates are polyoctahedral silsesquioxanes (POSS) true zero-order quartz retarders. The retarder case is usually kept on the shelf above the Stepper Polarimeter Camera.
 
