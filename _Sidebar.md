@@ -8,7 +8,7 @@
  * [Shutter Control](https://github.com/kira-hart/stepper-polarimeter/wiki/Shutter-Control) <br/>
  * [Image Sequence](https://github.com/kira-hart/stepper-polarimeter/wiki/Image-Sequence)<br/>
 
-3. File Structure and I/O <br/>
+3. [File Structure and I/O](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/File-Structure) <br/>
 4. [Calibration](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Calibration) <br/>
  * [Setting Exposure Times](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Setting-Exposure-Times) <br/>
  * [Wavelength Sweep](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Wavelength-Sweep) <br/>
