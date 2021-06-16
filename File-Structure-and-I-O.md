@@ -1,0 +1,1 @@
+The stepper utilized HDF5 (Hierarchical Data Format version 5) files to save and dynamically write measurement and calibration data files.
