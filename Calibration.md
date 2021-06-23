@@ -2,4 +2,4 @@ This section describes functions related to the calibration of the instrument fo
 
 1. [Setting Exposure Times](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Setting-Exposure-Times) <br/> 
 2. [Wavelength Sweep](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Wavelength-Sweep) <br/>
-2. [Air Measurement](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Air-Measurement( <br/>
+3. [Air Measurement](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Air-Measurement( <br/>
