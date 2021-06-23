@@ -1,4 +1,4 @@
-# Doing a Full Air Measurement
+# W Matrix of Air Measurement
 
 This code results in a W matrix that describes the air measurement. This W matrix should be saved into a hdf5 file so it can be used in the data analysis of the sample measurement. It will be used to find the Mueller Matrix of the sample. 
 
