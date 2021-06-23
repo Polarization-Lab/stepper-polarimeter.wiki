@@ -12,5 +12,6 @@
 4. [Calibration](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Calibration) <br/>
  * [Setting Exposure Times](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Setting-Exposure-Times) <br/>
  * [Wavelength Sweep](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Wavelength-Sweep) <br/>
+ * [Air Measurement](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Air-Measurement) <br/>
 5. [Polarimetric Data Analysis](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Polarimetric-Data-Analysis)<br/>
  * Functions
