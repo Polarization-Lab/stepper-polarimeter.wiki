@@ -13,5 +13,6 @@
  * [Setting Exposure Times](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Setting-Exposure-Times) <br/>
  * [Wavelength Sweep](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Wavelength-Sweep) <br/>
  * [Air Measurement](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Air-Measurement) <br/>
+ * [Zeroing Monochromator Hours](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Zeroing-the-Monochromator-Hours) <br/>
 5. [Polarimetric Data Analysis](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Polarimetric-Data-Analysis)<br/>
  * Functions
