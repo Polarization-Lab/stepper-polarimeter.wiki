@@ -22,8 +22,8 @@ The Stepper Polarimeter has a pair of visible spectrum retarders and near infrar
 
 The generator retarder (“GEN”) should be attached to the motor closer to the monochromator source. The analyzer retarder (“ANA”) should be attached to the motor closer to the camera.  When attaching the retarders, make sure the tick marks on the retarder mounts line up with the tick marks on the motor mounts when looking at the retarder face-on.
 
-### [Monochromator](https://www.axometrics.com/products/light-sources/tvs-2)
-Turn on the monochromator located to the right of the tent. It is the large, teal-colored box. The power switch is the green button on the front of the box. Let the monochromator warm up and stabilize for 5 minutes.  Verify the Stepper is aligned properly (often meaning: check to see if the beam is collimated).   Mount the sample in either transmission or reflection. 
+### Monochromator
+Turn on the [monochromator](https://www.axometrics.com/products/light-sources/tvs-2) located to the right of the tent. It is the large, teal-colored box. The power switch is the green button on the front of the box. Let the monochromator warm up and stabilize for 5 minutes.  Verify the Stepper is aligned properly (often meaning: check to see if the beam is collimated).   Mount the sample in either transmission or reflection. 
 
 ### Filters and Intensity Regulation
 To ensure proper calculations in the Mueller Matrix, the images taken by the Stepper cannot be saturated. Saturation occurs when the maximum number on the image intensity scale is above 65,536.  The maximum intensity will change as the Stepper retarders iterate through different polarization states. 
