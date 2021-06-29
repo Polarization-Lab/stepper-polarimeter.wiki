@@ -10,7 +10,7 @@ The instrument is comprised of
 * [Sample stage](https://www.newport.com/p/423)
 * POSS true zero-order LR on a [motorized rotation mount](https://www.newport.com/p/PR50PP)
 * [Wire-grid LP](https://moxtek.com/optics-product/visible-polarizers-optical-polarizers/l)
-* 16-bit CMOS camera
+* [16-bit CMOS camera](https://www.hamamatsu.com/jp/en/product/type/C11440-42U30/index.html)
 
 (2) and (3) form the Polarization State Generator (PSG); (5) and (6) form the Polarization State Analyzer (PSA)
 
