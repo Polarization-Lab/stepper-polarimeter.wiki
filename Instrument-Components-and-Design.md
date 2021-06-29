@@ -6,7 +6,7 @@ The instrument is comprised of
 * Beam splitter 
 * Reference detector
 * Glan-Thompson horizontal [linear polarizer (LP)](https://moxtek.com/optics-product/broadband-polarizer/)
-* POSS true zero-order [linear retarder (LR)](](https://www.meadowlark.com/precision-achromatic-retarder-p-91?mid=4)) on a motorized rotation mount
+* POSS true zero-order [linear retarder (LR)](https://www.meadowlark.com/precision-achromatic-retarder-p-91?mid=4)) on a motorized rotation mount)
 * [Sample stage](https://www.newport.com/p/423)
 * POSS true zero-order LR on a motorized rotation mount
 * Wire-grid LP
