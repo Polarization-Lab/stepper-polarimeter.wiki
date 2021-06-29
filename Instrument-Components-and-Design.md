@@ -8,7 +8,7 @@ The instrument is comprised of
 * Glan-Thompson horizontal [linear polarizer (LP)](https://moxtek.com/optics-product/broadband-polarizer/)
 * POSS true zero-order [linear retarder (LR) ](https://www.meadowlark.com/precision-achromatic-retarder-p-91?mid=4) on a motorized rotation mount
 * [Sample stage](https://www.newport.com/p/423)
-* POSS true zero-order LR on a motorized rotation mount
+* POSS true zero-order LR on a [motorized rotation mount](https://www.newport.com/p/PR50PP)
 * Wire-grid LP
 * 16-bit CMOS camera
 
