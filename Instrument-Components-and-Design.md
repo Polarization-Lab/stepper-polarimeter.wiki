@@ -3,11 +3,11 @@
 The instrument is comprised of
 
 * Collimating lens
-* Beam splitter
+* Beam splitter 
 * Reference detector
 * Glan-Thompson horizontal linear polarizer (LP)
 * POSS true zero-order linear retarder (LR) on a motorized rotation mount
-* Sample stage
+* [Sample stage](https://www.newport.com/p/423)
 * POSS true zero-order LR on a motorized rotation mount
 * Wire-grid LP
 * 16-bit CMOS camera
