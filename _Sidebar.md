@@ -9,6 +9,9 @@
  * [Image Sequence](https://github.com/kira-hart/stepper-polarimeter/wiki/Image-Sequence)<br/>
 
 3. [File Structure and I/O](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/File-Structure) <br/>
+ * [Air Measurement HDF5 File Structure](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Stepper-H5-File-Format) <br/>
+ * [Sample Measurement HDF5 File Structure](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Sample-H5-File-Format) <br/>
+
 4. [Calibration](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Calibration) <br/>
  * [Setting Exposure Times](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Setting-Exposure-Times) <br/>
  * [Wavelength Sweep](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Wavelength-Sweep) <br/>
