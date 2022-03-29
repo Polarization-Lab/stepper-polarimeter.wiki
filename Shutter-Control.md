@@ -7,12 +7,12 @@ There are 2 shutters associated with the stepper :
 The shutter internal to the axometrics is not designed to be repeatedly closed and opened and thus _**should not**_ be used to take dark field measurements. The control function is included for completeness but should only be utilized in rare circumstances when indicated by the manufacturer as it can become stuck. The external shutter is used for all dark field measurements.
 
 ## NI_shutter
-**[ ] = NI_shutter(position)**
+**[ ] = NI_shutter_Jake(position)**
 > _Summary_
 >This script opens and closes the external shutter using the NI DAQ. 
 
 >_Input_
->* **position** (bool). If true, the shutter will open, if false, the shutter will close
+>* **position** If 1, the shutter will open, if 0, the shutter will close
 
 >_Output_
 >* none
