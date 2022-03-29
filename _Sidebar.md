@@ -15,7 +15,7 @@
 4. [Calibration](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Calibration) <br/>
  * [Setting Exposure Times](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Setting-Exposure-Times) <br/>
  * [Wavelength Sweep](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Wavelength-Sweep) <br/>
- * [Air Measurement](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Air-Measurement) <br/>
+ * [Air Measurement](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Air-Measurement-Fit-Parameters) <br/>
  * [Zeroing Monochromator Hours](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Zeroing-the-Monochromator-Hours) <br/>
 
 5. [Data Reduction](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Data-Reduction) <br/>
