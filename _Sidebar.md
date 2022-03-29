@@ -12,14 +12,16 @@
  * [Air Measurement HDF5 File Structure](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Stepper-H5-File-Format) <br/>
  * [Sample Measurement HDF5 File Structure](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Sample-H5-File-Format) <br/>
 
-4. [Calibration](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Calibration) <br/>
- * [Setting Exposure Times](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Setting-Exposure-Times) <br/>
- * [Wavelength Sweep](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Wavelength-Sweep) <br/>
+4. [Taking a Measurement](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Taking-a-Measurement) <br/>
+  * [Setting Exposure Times](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Setting-Exposure-Times) <br/>
+  * [Sample Run](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Wavelength-Sweep) <br/>
+
+5. [Calibration](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Calibration) <br/>
  * [Air Measurement](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Air-Measurement-Fit-Parameters) <br/>
  * [Zeroing Monochromator Hours](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Zeroing-the-Monochromator-Hours) <br/>
 
-5. [Data Reduction](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Data-Reduction) <br/>
+6. [Data Reduction](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Data-Reduction) <br/>
  * [Mueller Matrix](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Mueller-Matrix) <br/>
 
-6. [Polarimetric Data Analysis](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Polarimetric-Data-Analysis)<br/>
+7. [Polarimetric Data Analysis](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Polarimetric-Data-Analysis)<br/>
  * Functions
