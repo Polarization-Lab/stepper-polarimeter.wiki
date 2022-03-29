@@ -1,6 +1,6 @@
 # Performing a Wavelength Sweep
 
-This function results in an hdf5 file of the full sweep of an array of wavelengths and exposures, for the purpose of performing an air calibration measurement.
+This function results in an hdf5 file of the full sweep of an array of wavelengths and exposures. This will need to be twice, once as an air measurement and once with the sample.
 
 **[ ] = wavelengthSweep(fn, wavelength, exposure, vid, num_meas, COMmono, ups, framesPerTrigger)**
 
