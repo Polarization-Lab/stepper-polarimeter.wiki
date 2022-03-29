@@ -6,7 +6,7 @@ This function results in an hdf5 file of the full sweep of an array of wavelengt
 
 ## samplerun.m
 > _Summary_
->This script is designed to run the wavelength sweep function. You should not have to edit anything in this function. In the samplerun.m script, write a new file path, input the array of wavelengths and exposures, and run the script. 
+>This script is designed to run the wavelengthSweep.m function.  In the samplerun script, write a new file path, input the array of wavelengths and exposures, and run the script. 
 
 
 >_Input_
