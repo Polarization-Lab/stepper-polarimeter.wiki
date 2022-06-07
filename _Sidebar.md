@@ -20,8 +20,5 @@
  * [Air Measurement](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Air-Measurement-Fit-Parameters) <br/>
  * [Zeroing Monochromator Hours](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Zeroing-the-Monochromator-Hours) <br/>
 
-6. [Data Reduction](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Data-Reduction) <br/>
- * [Mueller Matrix](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Mueller-Matrix) <br/>
-
-7. [Polarimetric Data Analysis](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Polarimetric-Data-Analysis)<br/>
+6. [Polarimetric Data Analysis](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Polarimetric-Data-Analysis)<br/>
  * Functions
