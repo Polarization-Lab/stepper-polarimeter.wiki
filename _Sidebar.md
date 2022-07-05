@@ -22,5 +22,6 @@
 
 6. [Polarimetric Data Analysis](https://github.com/Polarization-Lab/stepper-polarimeter/wiki/Polarimetric-Data-Analysis)<br/>
 
-7. [Measured Mueller Matrices](https://github.com/Polarization-Lab/stepper-polarimeter/files/9003748/MeasuredMuellerMatrices.pdf)
+7. [Measured Mueller Matrices](https://github.com/Polarization-Lab/stepper-polarimeter/files/9048137/584.kit.pdf)
+
 
